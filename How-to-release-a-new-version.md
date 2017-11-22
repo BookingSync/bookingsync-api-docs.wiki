@@ -23,7 +23,7 @@ Now, you have to generate and add your github token to your globals:
 
 > [https://github.com/skywinder/github-changelog-generator/#github-token](https://github.com/skywinder/github-changelog-generator/#github-token)
 
-...and **Viola!**
+...and **Voila!**
 You can generate a changelog for every repository using:
 ```
 github_changelog_generator
