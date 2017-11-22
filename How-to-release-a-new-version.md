@@ -39,7 +39,7 @@ Go to `.github_changelog_generator` file and replace the `future-release` value 
 ![](https://i.imgur.com/ALoclO5.png)
 
 ### 2. Generate changelog
-Run `gituhb_changelog_generator` command.
+Run `github_changelog_generator` command.
 
 ### 3. Commit&Push
 Commit those changes with a message in the format: `v3.6.0`.
@@ -49,7 +49,7 @@ Push the commit to the `origin/master`.
 Go to [new release page](https://github.com/BookingSync/bookingsync-api-docs/releases/new) and fulfill the form with:
 - the version number (**WARNING! version tag has to contain `v` as prefix**), eg. `v3.6.0`
 - release name
-- newly generated version changelog from `CHANGELOG.md` file. (just the one related with this version)
+- newly generated version changelog from `CHANGELOG.md` file. (just the one related to this version)
 ![](https://i.imgur.com/F1xVKLW.png)
 
 # Useful resources
