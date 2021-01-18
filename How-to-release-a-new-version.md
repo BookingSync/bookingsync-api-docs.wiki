@@ -52,6 +52,8 @@ Go to [new release page](https://github.com/BookingSync/bookingsync-api-docs/rel
 - newly generated version changelog from `CHANGELOG.md` file. (just the one related to this version)
 ![](https://i.imgur.com/F1xVKLW.png)
 
+After submiting the form run `bundle exec rake publish` in terminal, in order to publish new changes
+
 # Useful resources
 SemVer site: http://semver.org
 
