@@ -26,7 +26,7 @@ Now, you have to generate and add your github token to your globals:
 ...and **Voila!**
 You can generate a changelog for every repository using:
 ```
-github_changelog_generator
+github_changelog_generator --token GITHUB_TOKEN -u BookingSync -p bookingsync-api-docs
 ```
 
 ### Up to date
